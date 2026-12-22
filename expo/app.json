@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "PassaVisão",
+    "slug": "pa6dd6cf9cca64c8dad977b6cc413b2c5",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "pa6dd6cf9cca64c8dad977b6cc413b2c5",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "requireFullScreen": true,
+      "bundleIdentifier": "app.pa6dd6cf9cca64c8dad977b6cc413b2c5"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "./plugins/lovable-android-min-sdk",
+      "expo-router",
+      "expo-asset",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-image",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O PassaVisão acessa suas fotos para você escolher as imagens do seu anúncio.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "android": {
+      "package": "app.pa6dd6cf9cca64c8dad977b6cc413b2c5"
+    }
+  }
+}
